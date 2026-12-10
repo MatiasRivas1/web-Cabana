@@ -114,39 +114,70 @@
     <!-- SECCIÓN 3: REGLAS DE LA CABAÑA -->
     <section class="tarjeta">
       <h2>Reglas de la cabaña</h2>
-      <ul class="lista-reglas">
-        <li>
-          <strong>🏡 1. Cuidar las instalaciones</strong>
-          <span>Mantener en buen estado la cabaña, los muebles, los electrodomésticos y todos los elementos del lugar.</span>
-        </li>
-        <li>
-          <strong>🏊 2. Uso de la piscina</strong>
-          <span>Los menores deben estar siempre bajo la supervisión de un adulto. Evitar ingresar con objetos que puedan dañar la pileta.</span>
-        </li>
-        <li>
-          <strong>🐶 3. Mascotas bienvenidas</strong>
-          <span>Se permiten mascotas. Pedimos a los dueños que se hagan responsables de su cuidado y limpieza.</span>
-        </li>
-        <li>
-          <strong>🎶 4. Música y reuniones</strong>
-          <span>Se permite escuchar música y realizar reuniones. Pedimos disfrutar del espacio con responsabilidad y cuidar las instalaciones.</span>
-        </li>
-        <li>
-          <strong>🧹 5. Limpieza y residuos</strong>
-          <span>Mantener los espacios limpios y depositar la basura en los lugares correspondientes.</span>
-        </li>
-        <li>
-          <strong>🤝 6. Responsabilidad</strong>
-          <span>Cualquier daño ocasionado durante la estadía deberá ser informado y hacerse responsable quien lo haya ocasionado.</span>
-        </li>
+      
+      <!-- Vista compacta en 2 columnas (igual a comodidades) -->
+      <ul class="lista-comodidades">
+        <li>🏡 Cuidar las instalaciones</li>
+        <li>🏊 Uso de la piscina</li>
+        <li>🐶 Mascotas bienvenidas</li>
+        <li>🎶 Música y reuniones</li>
+        <li>🧹 Limpieza y residuos</li>
+        <li>🤝 Responsabilidad</li>
       </ul>
+
+      <!-- Botón para abrir/cerrar las descripciones completas -->
+      <button id="btn-detalle-reglas" class="btn-ver-mas" style="margin-top: 10px;">
+        Ver detalle de las reglas
+      </button>
+
+      <!-- Descripciones completas (arrancan ocultas hasta que toquen el botón) -->
+      <div id="detalle-reglas" class="oculto" style="margin-top: 10px;">
+        <ul class="lista-reglas">
+          <li>
+            <strong>🏡 1. Cuidar las instalaciones</strong>
+            <span>Mantener en buen estado la cabaña, los muebles, los electrodomésticos y todos los elementos del lugar.</span>
+          </li>
+          <li>
+            <strong>🏊 2. Uso de la piscina</strong>
+            <span>Los menores deben estar siempre bajo la supervisión de un adulto. Evitar ingresar con objetos que puedan dañar la pileta.</span>
+          </li>
+          <li>
+            <strong>🐶 3. Mascotas bienvenidas</strong>
+            <span>Se permiten mascotas. Pedimos a los dueños que se hagan responsables de su cuidado y limpieza.</span>
+          </li>
+          <li>
+            <strong>🎶 4. Música y reuniones</strong>
+            <span>Se permite escuchar música y realizar reuniones. Pedimos disfrutar del espacio con responsabilidad y cuidar las instalaciones.</span>
+          </li>
+          <li>
+            <strong>🧹 5. Limpieza y residuos</strong>
+            <span>Mantener los espacios limpios y depositar la basura en los lugares correspondientes.</span>
+          </li>
+          <li>
+            <strong>🤝 6. Responsabilidad</strong>
+            <span>Cualquier daño ocasionado durante la estadía deberá ser informado y hacerse responsable quien lo haya ocasionado.</span>
+          </li>
+        </ul>
+      </div>
+
       <!-- Descripción final de cierre -->
       <p class="nota-final-reglas">
         Queremos que disfruten de su estadía con total libertad y comodidad. La idea es que pasen un lindo momento y se sientan como en casa, cuidando el lugar para que todos puedan disfrutarlo.
       </p>
     </section>
 
-    <!-- SECCIÓN 4: UBICACIÓN Y HORARIOS -->
+    <!-- SECCIÓN 4: ACCESO AL SALTO TABAY -->
+    <section class="tarjeta">
+      <h2>Sendero al Salto Tabay</h2>
+      
+      <img src="img/salto.jpeg" alt="Salto Tabay desde el sendero de Cabaña LyL" class="foto-destacada">
+      
+      <p class="descripcion-seccion">
+        Contamos con un sendero natural que baja directo hacia el arroyo y el Salto Tabay, ideal para caminar, disfrutar de la naturaleza y conectarse con el entorno durante tu estadía.
+      </p>
+    </section>
+
+    <!-- SECCIÓN 5: UBICACIÓN Y HORARIOS -->
     <section class="tarjeta">
       <h2>Ubicación y horarios</h2>
       <p><strong>Check-in:</strong> a partir de las 06:00 hs</p>
@@ -157,6 +188,7 @@
         📍 Abrir ubicación en Google Maps
       </a>
     </section>
+
 
   </main>
 
@@ -176,7 +208,7 @@
     <img id="foto-ampliada" src="" alt="Vista ampliada de la cabaña">
   </div>
 
-  <!-- JAVASCRIPT: FILTRADO, LÍMITE INICIAL Y VISOR -->
+  <!-- JAVASCRIPT: FILTRADO, LÍMITE INICIAL, REGLAS Y VISOR -->
   <script>
     const botones = document.querySelectorAll('.btn-filtro');
     const fotos = document.querySelectorAll('.galeria img');
@@ -238,6 +270,17 @@
 
     // Ejecutamos una vez al cargar la página para mostrar solo las primeras 6
     actualizarGaleria();
+
+    // Desplegar u ocultar el detalle de las reglas
+    const btnDetalleReglas = document.getElementById('btn-detalle-reglas');
+    const detalleReglas = document.getElementById('detalle-reglas');
+
+    btnDetalleReglas.addEventListener('click', () => {
+      detalleReglas.classList.toggle('oculto');
+      btnDetalleReglas.textContent = detalleReglas.classList.contains('oculto')
+        ? 'Ver detalle de las reglas'
+        : 'Ocultar detalle';
+    });
 
     // Visor en pantalla completa al tocar cualquier miniatura
     const visor = document.getElementById('visor-fotos');

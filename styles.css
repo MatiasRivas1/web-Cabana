@@ -14,10 +14,10 @@ body {
 .contenedor {
   max-width: 680px;
   margin: 0 auto;
-  padding: 0 12px; /* Márgenes laterales más ajustados en celular */
+  padding: 0 12px; /* Márgenes laterales ajustados para celular */
 }
 
-/* Encabezado principal más compacto */
+/* Encabezado principal compacto */
 .hero {
   background-color: #28332B;
   color: #F7F1E5;
@@ -57,7 +57,7 @@ body {
   background-color: #FFFFFF;
   border: 1px solid #E1D8BC;
   border-radius: 12px;
-  padding: 15px; /* Menos relleno interno para aprovechar el ancho del celular */
+  padding: 15px;
   margin-bottom: 14px;
   box-shadow: 0 3px 10px rgba(83, 99, 76, 0.06);
 }
@@ -74,6 +74,11 @@ body {
 .tarjeta p {
   font-size: 0.9rem;
   margin-bottom: 6px;
+}
+
+.descripcion-seccion {
+  color: #53634C;
+  margin-bottom: 12px;
 }
 
 /* Botones de filtro de la galería */
@@ -128,7 +133,7 @@ body {
   transform: scale(1.02);
 }
 
-/* Botón para expandir o contraer la galería */
+/* Botón para expandir o contraer la galería y las reglas */
 .btn-ver-mas {
   display: block;
   width: 100%;
@@ -151,7 +156,7 @@ body {
 .lista-comodidades {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(2, 1fr); /* 2 cuadritos lado a lado en celular */
+  grid-template-columns: repeat(2, 1fr);
   gap: 8px;
 }
 
@@ -161,16 +166,94 @@ body {
   border-left: 3px solid #53634C;
   border-radius: 8px;
   padding: 8px 10px;
-  font-size: 0.82rem; /* Letra proporcionada para que entre bien en 2 columnas */
+  font-size: 0.82rem;
   font-weight: 500;
   color: #28332B;
   display: flex;
-  align-items: center; /* Centra el texto verticalmente si un cuadro es más alto que el de al lado */
+  align-items: center;
+}
+
+/* Foto destacada para eventos y sendero al salto */
+.foto-destacada {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  object-position: center 55%;
+  border-radius: 10px;
+  border: 1px solid #E1D8BC;
+  margin-bottom: 12px;
+}
+
+/* Botón de consulta para eventos */
+.boton-evento {
+  display: block;
+  width: 100%;
+  background-color: #25D366;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 0.92rem;
+  text-decoration: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(37, 211, 102, 0.25);
+}
+
+.boton-evento:hover {
+  background-color: #1ebe5d;
+}
+
+/* CUADROS COMPACTOS PARA DETALLE DE REGLAS */
+.lista-reglas {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px;
+}
+
+@media (min-width: 550px) {
+  .lista-reglas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.lista-reglas li {
+  background-color: #F7F1E5;
+  border: 1px solid #E1D8BC;
+  border-left: 3px solid #53634C;
+  border-radius: 8px;
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.lista-reglas li strong {
+  font-size: 0.83rem;
+  color: #28332B;
+}
+
+.lista-reglas li span {
+  font-size: 0.78rem;
+  color: #53634C;
+  line-height: 1.3;
+}
+
+/* Cuadro final de cierre de reglas */
+.nota-final-reglas {
+  margin-top: 10px;
+  padding: 10px;
+  background-color: #E1D8BC;
+  color: #28332B;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  text-align: center;
+  line-height: 1.35;
 }
 
 /* Botón Google Maps */
 .boton-mapa {
-  display: block; /* Ocupa todo el ancho de la tarjeta en celular para tocarlo fácil */
+  display: block;
   margin-top: 10px;
   background-color: #53634C;
   color: #F7F1E5;
@@ -252,79 +335,4 @@ footer {
 
 .oculto {
   display: none;
-}
-/* Foto destacada para la sección de eventos */
-.foto-destacada {
-  width: 100%;
-  height: 190px; /* Alto equilibrado para celular: se luce sin ocupar toda la pantalla */
-  object-fit: cover; /* Recorta sin deformar */
-  border-radius: 10px;
-  border: 1px solid #E1D8BC;
-  margin-bottom: 14px;
-}
-
-/* Botón de consulta para eventos */
-.boton-evento {
-  display: block;
-  width: 100%;
-  background-color: #25D366;
-  color: #ffffff;
-  font-weight: bold;
-  font-size: 0.92rem;
-  text-decoration: none;
-  padding: 12px 16px;
-  border-radius: 8px;
-  text-align: center;
-  box-shadow: 0 3px 10px rgba(37, 211, 102, 0.25);
-}
-
-.boton-evento:hover {
-  background-color: #1ebe5d;
-}
-/* CUADROS COMPACTOS PARA REGLAS (Optimizado para celular) */
-.lista-reglas {
-  list-style: none;
-  display: grid;
-  grid-template-columns: 1fr; /* 1 columna en celular para que el texto no se corte en muchas líneas */
-  gap: 6px; /* Espacio mínimo entre regla y regla */
-}
-
-@media (min-width: 550px) {
-  .lista-reglas {
-    grid-template-columns: repeat(2, 1fr); /* En compu o tablet se acomodan de a 2 */
-  }
-}
-
-.lista-reglas li {
-  background-color: #F7F1E5;
-  border: 1px solid #E1D8BC;
-  border-left: 3px solid #53634C;
-  border-radius: 8px;
-  padding: 8px 10px; /* Relleno interno reducido */
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.lista-reglas li strong {
-  font-size: 0.83rem; /* Título compacto */
-  color: #28332B;
-}
-
-.lista-reglas li span {
-  font-size: 0.78rem; /* Descripción chica y legible */
-  color: #53634C;
-  line-height: 1.3; /* Renglones pegaditos sin amontonarse */
-}
-
-/* Cuadro final de cierre compacto */
-.nota-final-reglas {
-  margin-top: 10px;
-  padding: 10px;
-  background-color: #E1D8BC;
-  color: #28332B;
-  border-radius: 8px;
-  font-size: 0.8rem;
-  text-align: center;
-  line-height: 1.35;
 }

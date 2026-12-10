@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cabaña LyL - Alquiler Temporario</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="hero">
+    <div class="contenedor">
+      <h1>Cabaña LyL</h1>
+      <p class="subtitulo">Descanso y naturaleza • Jardín América, Misiones</p>
+      
+      <a href="https://wa.me/5493743557327?text=Hola!%20Escaneé%20el%20QR%20y%20quiero%20consultar%20disponibilidad%20para%20la%20cabaña." 
+         class="boton-whatsapp" target="_blank">
+        Consultar disponibilidad por WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main class="contenedor">
+
+    <!-- SECCIÓN 1: COMODIDADES -->
+    <section class="tarjeta">
+      <h2>¿Qué incluye la estadía?</h2>
+      <p class="descripcion-seccion">Todo lo necesario para una estadía cómoda y sin preocupaciones.</p>
+      <ul class="lista-comodidades">
+        <li>💤 Camas para 5 personas</li>
+        <li>❄️ Aire acondicionado frío/calor</li>
+        <li>📶 Wi-Fi de alta velocidad</li>
+        <li>🥩 Parrilla y quincho privado</li>
+        <li>🚗 Cochera dentro del predio</li>
+        <li>🛏️ Totalmente Amueblada</li>
+      </ul>
+    </section>
+    
+    <!-- SECCIÓN 2: GALERÍA CON FILTROS POR AMBIENTE -->
+    <section class="tarjeta">
+      <h2>Galería de fotos</h2>
+
+      <div class="filtros-galeria">
+        <button class="btn-filtro activo" data-filtro="todas">Todas</button>
+        <button class="btn-filtro" data-filtro="patio">Patio</button>
+        <button class="btn-filtro" data-filtro="pileta">Pileta</button>
+        <button class="btn-filtro" data-filtro="interior">Interior</button>
+        <button class="btn-filtro" data-filtro="quincho">Quincho</button>
+      </div>
+
+      <div class="galeria">
+        <img src="img/foto (1).jpeg" alt="Foto de la cabaña" data-categoria="patio">
+        <img src="img/foto (2).jpeg" alt="Foto de la cabaña" data-categoria="patio">
+        <img src="img/foto (3).jpeg" alt="Foto de la cabaña" data-categoria="pileta">
+        <img src="img/foto (4).jpeg" alt="Foto de la cabaña" data-categoria="pileta">
+        <img src="img/foto (5).jpeg" alt="Foto de la cabaña" data-categoria="patio">
+        <img src="img/foto (6).jpeg" alt="Foto de la cabaña" data-categoria="quincho">
+        <img src="img/foto (7).jpeg" alt="Foto de la cabaña" data-categoria="patio">
+        <img src="img/foto (8).jpeg" alt="Foto de la cabaña" data-categoria="pileta">
+        <img src="img/foto (9).jpeg" alt="Foto de la cabaña" data-categoria="pileta">
+        <img src="img/foto (10).jpeg" alt="Foto de la cabaña" data-categoria="interior">
+        <img src="img/foto (11).jpeg" alt="Foto de la cabaña" data-categoria="interior">
+        <img src="img/foto (12).jpeg" alt="Foto de la cabaña" data-categoria="interior">
+        <img src="img/foto (13).jpeg" alt="Foto de la cabaña" data-categoria="interior">
+        <img src="img/foto (14).jpeg" alt="Foto de la cabaña" data-categoria="interior">
+        <img src="img/foto (15).jpeg" alt="Foto de la cabaña" data-categoria="interior">
+        <img src="img/foto (16).jpeg" alt="Foto de la cabaña" data-categoria="interior">
+        <img src="img/foto (17).jpeg" alt="Foto de la cabaña" data-categoria="interior">
+        <img src="img/foto (18).jpeg" alt="Foto de la cabaña" data-categoria="interior">
+        <img src="img/foto (19).jpeg" alt="Foto de la cabaña" data-categoria="quincho">
+        <img src="img/foto (20).jpeg" alt="Foto de la cabaña" data-categoria="quincho">
+        <img src="img/foto (21).jpeg" alt="Foto de la cabaña" data-categoria="quincho">
+        <img src="img/foto (22).jpeg" alt="Foto de la cabaña" data-categoria="quincho">
+        <img src="img/foto (23).jpeg" alt="Foto de la cabaña" data-categoria="patio">
+        <img src="img/foto (24).jpeg" alt="Foto de la cabaña" data-categoria="patio">
+        <img src="img/foto (25).jpeg" alt="Foto de la cabaña" data-categoria="quincho">
+        <img src="img/foto (26).jpeg" alt="Foto de la cabaña" data-categoria="pileta">
+        <img src="img/foto (27).jpeg" alt="Foto de la cabaña" data-categoria="pileta">
+        <img src="img/foto (28).jpeg" alt="Foto de la cabaña" data-categoria="patio">
+      </div>
+
+      <!-- Botón para desplegar el resto de las fotos sin hacer eterna la página -->
+      <button id="btn-ver-mas" class="btn-ver-mas">Ver todas las fotos (28)</button>
+    </section>
+
+    <!-- SECCIÓN NUEVA: ALQUILER DE PISCINA PARA EVENTOS -->
+    <section class="tarjeta">
+      <h2>Alquiler de Piscina para Eventos</h2>
+      
+      <!-- Foto destacada arriba (usa img/foto (4).jpeg con una clase propia) -->
+      <img src="img/foto (4).jpeg" alt="Piscina para eventos en Cabaña LyL" class="foto-destacada">
+      
+      <p class="descripcion-seccion">Disponemos de nuestra piscina para alquiler en eventos, reuniones y celebraciones. Escribinos para coordinar fecha.</p>
+      
+      <!-- Botón directo a WhatsApp con un mensaje personalizado para eventos -->
+      <a href="https://wa.me/5493743557327?text=Hola!%20Vi%20la%20página%20de%20Cabaña%20LyL%20y%20quiero%20consultar%20por%20el%20alquiler%20de%20la%20piscina%20para%20un%20evento." 
+         class="boton-evento" target="_blank">
+        💬 Consultar para un evento
+      </a>
+    </section>
+
+    <!-- SECCIÓN 3: REGLAS DE LA CABAÑA -->
+    <section class="tarjeta">
+      <h2>Reglas de la cabaña</h2>
+      <ul class="lista-comodidades">
+        <li>🔇 Horario de descanso: de 23:00 a 08:00 hs</li>
+        <li>🚭 Prohibido fumar en el interior</li>
+        <li>🐾 Consultar previamente por mascotas</li>
+        <li>🏊 Uso responsable de la pileta (niños con supervisión)</li>
+        <li>👥 No se permiten visitas externas sin aviso</li>
+        <li>🧹 Cuidar el mobiliario y entregar en orden</li>
+      </ul>
+    </section>
+
+    <!-- SECCIÓN 4: UBICACIÓN Y HORARIOS -->
+    <section class="tarjeta">
+      <h2>Ubicación y horarios</h2>
+      <p><strong>Check-in:</strong> a partir de las 06:00 hs</p>
+      <p><strong>Check-out:</strong> Se concuerda con el dueño</p>
+      <p>Nos encontramos en una zona tranquila de fácil acceso.</p>
+      
+      <a href="https://maps.google.com" class="boton-mapa" target="_blank">
+        📍 Abrir ubicación en Google Maps
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Cabaña LyL • Escaneá o compartí este enlace para reservar</p>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/5493743557327?text=Hola!%20Vi%20la%20página%20de%20Cabaña%20LyL%20y%20quiero%20hacer%20una%20consulta." 
+     class="whatsapp-flotante" target="_blank" aria-label="Contactar por WhatsApp">
+    💬 WhatsApp
+  </a>
+
+  <!-- VISOR DE FOTO AMPLIADA -->
+  <div id="visor-fotos" class="visor-modal oculto">
+    <button id="cerrar-visor" class="boton-cerrar" aria-label="Cerrar imagen">&times;</button>
+    <img id="foto-ampliada" src="" alt="Vista ampliada de la cabaña">
+  </div>
+
+  <!-- JAVASCRIPT: FILTRADO, LÍMITE INICIAL Y VISOR -->
+  <script>
+    const botones = document.querySelectorAll('.btn-filtro');
+    const fotos = document.querySelectorAll('.galeria img');
+    const btnVerMas = document.getElementById('btn-ver-mas');
+
+    const LIMITE_INICIAL = 6; // Cantidad de fotos que se ven al abrir la página (2 filas de 3)
+    let mostrarTodas = false;
+    let filtroActual = 'todas';
+
+    // Función central que decide qué fotos mostrar según el filtro y si tocó "Ver más"
+    function actualizarGaleria() {
+      let fotosCoincidentes = 0;
+
+      fotos.forEach(foto => {
+        const categoriaFoto = foto.getAttribute('data-categoria');
+        const coincide = (filtroActual === 'todas' || categoriaFoto === filtroActual);
+
+        if (coincide) {
+          fotosCoincidentes++;
+          // Si está en "Todas" y no tocó "Ver más", ocultamos a partir de la foto 7
+          if (filtroActual === 'todas' && !mostrarTodas && fotosCoincidentes > LIMITE_INICIAL) {
+            foto.classList.add('oculto');
+          } else {
+            foto.classList.remove('oculto');
+          }
+        } else {
+          foto.classList.add('oculto');
+        }
+      });
+
+      // El botón "Ver más" solo hace falta en la pestaña "Todas"
+      if (filtroActual === 'todas' && fotosCoincidentes > LIMITE_INICIAL) {
+        btnVerMas.classList.remove('oculto');
+        btnVerMas.textContent = mostrarTodas 
+          ? 'Ver menos fotos' 
+          : `Ver todas las fotos (${fotosCoincidentes})`;
+      } else {
+        btnVerMas.classList.add('oculto');
+      }
+    }
+
+    // Al tocar el botón "Ver todas las fotos" / "Ver menos fotos"
+    btnVerMas.addEventListener('click', () => {
+      mostrarTodas = !mostrarTodas;
+      actualizarGaleria();
+    });
+
+    // Al tocar los filtros (Todas, Patio, Pileta, Interior, Quincho)
+    botones.forEach(boton => {
+      boton.addEventListener('click', () => {
+        botones.forEach(b => b.classList.remove('activo'));
+        boton.classList.add('activo');
+
+        filtroActual = boton.getAttribute('data-filtro');
+        mostrarTodas = false; // Reinicia el plegado al cambiar de pestaña
+        actualizarGaleria();
+      });
+    });
+
+    // Ejecutamos una vez al cargar la página para mostrar solo las primeras 6
+    actualizarGaleria();
+
+    // Visor en pantalla completa al tocar cualquier miniatura
+    const visor = document.getElementById('visor-fotos');
+    const fotoAmpliada = document.getElementById('foto-ampliada');
+    const botonCerrar = document.getElementById('cerrar-visor');
+
+    fotos.forEach(foto => {
+      foto.addEventListener('click', () => {
+        fotoAmpliada.src = foto.src;
+        visor.classList.remove('oculto');
+      });
+    });
+
+    botonCerrar.addEventListener('click', () => {
+      visor.classList.add('oculto');
+    });
+
+    visor.addEventListener('click', (evento) => {
+      if (evento.target === visor) {
+        visor.classList.add('oculto');
+      }
+    });
+  </script>
+
+</body>
+</html>

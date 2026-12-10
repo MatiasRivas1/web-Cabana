@@ -1,0 +1,283 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #F7F1E5;
+  color: #28332B;
+  line-height: 1.45;
+}
+
+.contenedor {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 12px; /* Márgenes laterales más ajustados en celular */
+}
+
+/* Encabezado principal más compacto */
+.hero {
+  background-color: #28332B;
+  color: #F7F1E5;
+  text-align: center;
+  padding: 28px 14px;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: 1.75rem;
+  margin-bottom: 4px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.subtitulo {
+  color: #E1D8BC;
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+/* Botón de WhatsApp en portada */
+.boton-whatsapp {
+  display: inline-block;
+  background-color: #25D366;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 11px 20px;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px rgba(40, 51, 43, 0.25);
+  font-size: 0.9rem;
+}
+
+/* TARJETAS Y CUADROS PRINCIPALES */
+.tarjeta {
+  background-color: #FFFFFF;
+  border: 1px solid #E1D8BC;
+  border-radius: 12px;
+  padding: 15px; /* Menos relleno interno para aprovechar el ancho del celular */
+  margin-bottom: 14px;
+  box-shadow: 0 3px 10px rgba(83, 99, 76, 0.06);
+}
+
+.tarjeta h2 {
+  color: #28332B;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #E1D8BC;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.tarjeta p {
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+/* Botones de filtro de la galería */
+.filtros-galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.btn-filtro {
+  background-color: #F7F1E5;
+  color: #53634C;
+  border: 1px solid #B8B99A;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-filtro.activo {
+  background-color: #28332B;
+  color: #F7F1E5;
+  border-color: #28332B;
+}
+
+/* CUADRÍCULA DE FOTOS COMPACTA (3 columnas en celular) */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.galeria img {
+  width: 100%;
+  height: 105px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #E1D8BC;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+@media (min-width: 600px) {
+  .galeria img {
+    height: 165px;
+  }
+}
+
+.galeria img:hover {
+  transform: scale(1.02);
+}
+
+/* Botón para expandir o contraer la galería */
+.btn-ver-mas {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  background-color: #F7F1E5;
+  color: #28332B;
+  border: 1px solid #B8B99A;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-ver-mas:hover {
+  background-color: #E1D8BC;
+}
+
+/* CUADROS COMPACTOS DE 2 COLUMNAS PARA COMODIDADES Y REGLAS */
+.lista-comodidades {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 cuadritos lado a lado en celular */
+  gap: 8px;
+}
+
+.lista-comodidades li {
+  background-color: #F7F1E5;
+  border: 1px solid #E1D8BC;
+  border-left: 3px solid #53634C;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 0.82rem; /* Letra proporcionada para que entre bien en 2 columnas */
+  font-weight: 500;
+  color: #28332B;
+  display: flex;
+  align-items: center; /* Centra el texto verticalmente si un cuadro es más alto que el de al lado */
+}
+
+/* Botón Google Maps */
+.boton-mapa {
+  display: block; /* Ocupa todo el ancho de la tarjeta en celular para tocarlo fácil */
+  margin-top: 10px;
+  background-color: #53634C;
+  color: #F7F1E5;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.boton-mapa:hover {
+  background-color: #28332B;
+}
+
+footer {
+  text-align: center;
+  padding: 16px 16px 75px 16px;
+  font-size: 0.8rem;
+  color: #879477;
+}
+
+/* BOTÓN FLOTANTE DE WHATSAPP */
+.whatsapp-flotante {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  background-color: #25D366;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 0.92rem;
+  text-decoration: none;
+  padding: 12px 18px;
+  border-radius: 50px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+  z-index: 900;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.whatsapp-flotante:hover {
+  background-color: #1ebe5d;
+  transform: scale(1.05);
+}
+
+/* VISOR EN PANTALLA COMPLETA */
+.visor-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(20, 26, 22, 0.92);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 16px;
+}
+
+.visor-modal img {
+  max-width: 95%;
+  max-height: 85vh;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  object-fit: contain;
+}
+
+.boton-cerrar {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  background: none;
+  border: none;
+  color: #F7F1E5;
+  font-size: 2.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.oculto {
+  display: none;
+}
+/* Foto destacada para la sección de eventos */
+.foto-destacada {
+  width: 100%;
+  height: 190px; /* Alto equilibrado para celular: se luce sin ocupar toda la pantalla */
+  object-fit: cover; /* Recorta sin deformar */
+  border-radius: 10px;
+  border: 1px solid #E1D8BC;
+  margin-bottom: 14px;
+}
+
+/* Botón de consulta para eventos */
+.boton-evento {
+  display: block;
+  width: 100%;
+  background-color: #25D366;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 0.92rem;
+  text-decoration: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(37, 211, 102, 0.25);
+}
+
+.boton-evento:hover {
+  background-color: #1ebe5d;
+}
